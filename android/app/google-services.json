@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "730731009941",
+    "project_id": "blink-chat-fc36e",
+    "storage_bucket": "blink-chat-fc36e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730731009941:android:a320ffd2c6dd9c3bccc89c",
+        "android_client_info": {
+          "package_name": "com.example.blink_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd2oBILNzNuQDjirJKQqmc5Z7h4Hi68No"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
